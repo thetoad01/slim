@@ -61,6 +61,26 @@ final class RelatedLinks
                 url: 'https://en.wikipedia.org/wiki/Defoe_Shipbuilding_Company',
                 summary: 'An overview from 1905 on the Saginaw River through the war contracts, the postwar Charles F. Adams-class destroyers, and the 1976 closure. Early fishing boats, the roll-over, minesweepers and guided-missile destroyers, and what became of the site.',
             ),
+            new RelatedLink(
+                source: 'MLive / The Bay City Times',
+                title: 'From Titanic wreck to presidential yacht, Bay City shipbuilder left mark on history',
+                url: 'https://www.mlive.com/news/saginaw-bay-city/2024/08/from-titanic-wreck-to-presidential-yacht-bay-city-shipbuilder-left-mark-on-history.html',
+                summary: 'Ships that left this river and kept turning up: R/V Knorr, the research vessel Robert Ballard was aboard when Titanic was found in 1985; the yacht Lenore, later the presidential yacht under Eisenhower, Kennedy, and Nixon; and the freighters Charles L. Hutchinson and Richard M. Marshall. Helen Defoe on the knock-down boats, Ric Mixter on the roll-over, and the Navy contracts that ended after Vietnam.',
+                credit: 'By Joey Oliver — published August 31, 2024',
+            ),
+            new RelatedLink(
+                source: 'Great Lakes Vessel History',
+                title: 'Richard M. Marshall',
+                url: 'https://www.greatlakesvesselhistory.com/histories-by-name/m/marshall-richard-m',
+                summary: 'Hull 424, a 644-foot steam bulk freighter launched at Bay City on 29 January 1953 for Great Lakes Steamship Company. Entered service that August. Later Joseph S. Wood, John Dykstra, and Benson Ford (2). Laid up at Dearborn in December 1984, sold for scrap in 1986, and towed to Recife in 1987.',
+            ),
+            new RelatedLink(
+                source: 'Military History of the Upper Great Lakes',
+                title: 'HMAS Perth (II) D38',
+                url: 'https://ss.sites.mtu.edu/mhugl/2016/10/18/hmas-perth-ii-d38/',
+                summary: 'Lead ship of the three Charles F. Adams-class hulls bought from this yard for the Royal Australian Navy — DDG-25, 26, and 27, which became Perth, Hobart, and Brisbane. Commissioned 1965, paid off 1999. Vietnam service with the Seventh Fleet, including Operation Sea Dragon, the hit off Sam Son that wounded four of her crew, and the U.S. Navy Unit Commendation for her first deployment.',
+                credit: 'Published 18 October 2016 by Zach Bauman',
+            ),
         ];
     }
 
