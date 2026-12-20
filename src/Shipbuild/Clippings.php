@@ -136,6 +136,15 @@ final class Clippings
                 'presented' => 'The Bay City Times, Wednesday, March 1, 2006.',
                 'markdown' => 'content/clippings/savitar-comes-home.md',
             ],
+            'plastic-ship-exhibit' => [
+                'hullNo' => '02.2.4',
+                'tag' => '1954',
+                'title' => 'Defoe Sponsors Public Exhibit of Plastic Ship',
+                'summary' => 'Defoe shipyards exhibits a plastic hull section at the Naval Reserve center open house. A 57-foot plastic minesweeper is underway.',
+                'byline' => 'Times Staff Photo.',
+                'presented' => 'Unknown newspaper, most likely The Bay City Times. May 15, 1954.',
+                'markdown' => 'content/clippings/plastic-ship-exhibit.md',
+            ],
         ];
     }
 }

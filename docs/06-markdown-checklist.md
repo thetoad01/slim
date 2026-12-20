@@ -19,6 +19,7 @@ Photographs, related links, and room indexes are not transcripts. They are not i
 | [x] | Five Torpedo Chasers for Government | `src/Shipbuild/Clippings.php` | `content/clippings/torpedo-chasers.md` |
 | [x] | Our Lakefaring History | `src/Shipbuild/Clippings.php` | `content/clippings/lakefaring-history.md` |
 | [x] | ‘Savitar’ Comes Home | `src/Shipbuild/Clippings.php` | `content/clippings/savitar-comes-home.md` |
+| [x] | Defoe Sponsors Public Exhibit of Plastic Ship | `src/Shipbuild/Clippings.php` | `content/clippings/plastic-ship-exhibit.md` |
 
 ## Still in PHP
 

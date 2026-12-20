@@ -62,10 +62,11 @@ Hull 02. Related links stays last.
 |------|------|------|--------|
 | `/shipbuild` | 02 | Archive index | All six rooms linked |
 | `/shipbuild/photographs` | 02.1 | Photographs | R/V Knorr, USS Lester, and USS Carpellotti posted |
-| `/shipbuild/clippings` | 02.2 | News clippings | 02.2.1–02.2.3 linked |
+| `/shipbuild/clippings` | 02.2 | News clippings | 02.2.1–02.2.4 linked |
 | `/shipbuild/clippings/torpedo-chasers` | 02.2.1 | Five Torpedo Chasers for Government | 1917 |
 | `/shipbuild/clippings/lakefaring-history` | 02.2.2 | Our Lakefaring History | *The Saginaw News*, 16 January 1999 |
 | `/shipbuild/clippings/savitar-comes-home` | 02.2.3 | ‘Savitar’ Comes Home | *The Bay City Times*, 1 March 2006 |
+| `/shipbuild/clippings/plastic-ship-exhibit` | 02.2.4 | Defoe Sponsors Public Exhibit of Plastic Ship | Unknown newspaper, most likely *The Bay City Times*, 15 May 1954 |
 | `/shipbuild/the-rollover` | 02.3 | *The Rollover* | Stub. No issues posted |
 | `/shipbuild/family` | 02.4 | Family papers | 02.4.1 linked |
 | `/shipbuild/family/investigation-war-effort` | 02.4.1 | Investigation of the Progress of the War Effort | Harry Defoe, 1943 |

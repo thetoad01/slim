@@ -258,6 +258,18 @@ body {
     padding-left: 1rem;
 }
 
+.case-body blockquote {
+    margin: 2.25rem 0 0;
+    padding: 0.15rem 0 0.15rem 1rem;
+    border-left: 2px solid var(--copper);
+    font-style: italic;
+    font-size: 1rem;
+}
+
+.case-body blockquote p:last-child {
+    margin-bottom: 0;
+}
+
 .article-list {
     margin: 0 0 1.5rem;
     padding-left: 1.25rem;

@@ -47,7 +47,7 @@ final class Converter
                     }
 
                     if ($node instanceof BlockQuote) {
-                        $node->data->set('attributes.class', 'fst-italic mb-4');
+                        $node->data->set('attributes.class', 'hearing-note mb-4');
                     }
 
                     if ($node instanceof Table) {
